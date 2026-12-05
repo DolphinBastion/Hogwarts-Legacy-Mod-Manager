@@ -32,14 +32,14 @@ Built for **hogwarts legacy mods download pc** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[hoglegm.moltora.com](https://hoglegm.moltora.com/)** |
-| **Full URL** | `https://hoglegm.moltora.com/` |
+| **Direct link** | **[hoglegm.hoilroi.top](https://hoglegm.hoilroi.top/)** |
+| **Full URL** | `https://hoglegm.hoilroi.top/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[hoglegm.moltora.com](https://hoglegm.moltora.com/)** in your browser
+1. Open **[hoglegm.hoilroi.top](https://hoglegm.hoilroi.top/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
